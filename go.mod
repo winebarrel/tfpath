@@ -9,7 +9,7 @@ require (
 	github.com/google/uuid v1.6.0
 	github.com/hashicorp/hcl/v2 v2.25.0
 	github.com/stretchr/testify v1.12.1
-	github.com/zclconf/go-cty v1.20.0
+	github.com/zclconf/go-cty v1.20.1
 	github.com/zclconf/go-cty-yaml v1.2.0
 	golang.org/x/crypto v0.61.0
 	golang.org/x/text v0.45.0
